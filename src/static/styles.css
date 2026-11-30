@@ -63,6 +63,12 @@ section h3 {
   border: 1px solid #ddd;
   border-radius: 5px;
   background-color: #f9f9f9;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.activity-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(26, 35, 126, 0.12);
 }
 
 .activity-card h4 {
@@ -72,6 +78,64 @@ section h3 {
 
 .activity-card p {
   margin-bottom: 8px;
+}
+
+.participants-section {
+  margin-top: 15px;
+  padding: 12px 14px;
+  border: 1px solid #e0e4f5;
+  border-radius: 6px;
+  background-color: #f1f3fc;
+}
+
+.participants-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.participants-heading h5 {
+  color: #1a237e;
+  font-size: 14px;
+}
+
+.participant-count {
+  min-width: 24px;
+  padding: 1px 8px;
+  border-radius: 12px;
+  background-color: #dfe3f7;
+  color: #1a237e;
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.participant-list {
+  margin-top: 8px;
+  list-style: none;
+  padding-left: 0;
+  color: #444;
+}
+
+.participant-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.participant-email {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.participants-empty {
+  margin-top: 6px;
+  color: #666;
+  font-size: 14px;
+  font-style: italic;
 }
 
 .form-group {
@@ -106,6 +170,39 @@ button {
 
 button:hover {
   background-color: #3949ab;
+}
+
+.delete-participant-button {
+  display: inline-flex;
+  flex: 0 0 30px;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 5px;
+  border: 1px solid #f0b8b4;
+  border-radius: 5px;
+  background-color: transparent;
+  color: #b42318;
+}
+
+.delete-participant-button:hover {
+  background-color: #ffebee;
+}
+
+.delete-participant-button:focus-visible {
+  outline: 2px solid #b42318;
+  outline-offset: 2px;
+}
+
+.delete-participant-button svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8px;
 }
 
 .message {
